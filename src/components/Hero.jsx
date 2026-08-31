@@ -98,30 +98,11 @@ const Hero = ({ onOpenResume }) => {
           </div>
         </div>
 
-        {/* Right: Photo + Resume Buttons */}
+        {/* Right: Photo */}
         <div className="hero-img-container">
           <div className="hero-img-frame">
             <img src="/profile.jpg" alt="Gorita Abhilash Reddy" />
             <div className="hero-img-ring"></div>
-          </div>
-          {/* Resume buttons below photo */}
-          <div className="hero-photo-ctas" style={{ gap: '10px' }}>
-            <button
-              type="button"
-              onClick={onOpenResume}
-              className="btn btn-primary"
-              style={{ width: '100%' }}
-            >
-              👁️ View Resume
-            </button>
-            <a
-              href="/resume.pdf"
-              download="Abhilash_Reddy_Resume.pdf"
-              className="btn btn-secondary"
-              style={{ width: '100%' }}
-            >
-              ⬇ Download Resume
-            </a>
           </div>
         </div>
       </div>
