@@ -9,10 +9,12 @@ import Achievements from './components/Achievements';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ScrollToTop from './components/ScrollToTop';
+import ResumeModal from './components/ResumeModal';
 
 function App() {
   const [activeSection, setActiveSection] = useState('hero');
   const [skillFilter, setSkillFilter] = useState(null);
+  const [isResumeOpen, setIsResumeOpen] = useState(false);
 
   useEffect(() => {
     // Custom cursor follower logic
@@ -153,8 +155,8 @@ function App() {
     <>
       <div id="cur"></div>
       <div id="cur2"></div>
-      <Navbar activeSection={activeSection} />
-      <Hero />
+      <Navbar activeSection={activeSection} onOpenResume={() => setIsResumeOpen(true)} />
+      <Hero onOpenResume={() => setIsResumeOpen(true)} />
       <Skills onSkillClick={handleSkillClick} />
       <Projects skillFilter={skillFilter} onClearFilter={() => setSkillFilter(null)} />
       <Education />
@@ -163,6 +165,7 @@ function App() {
       <Contact />
       <Footer />
       <ScrollToTop />
+      <ResumeModal isOpen={isResumeOpen} onClose={() => setIsResumeOpen(false)} />
     </>
   );
 }

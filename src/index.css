@@ -1052,6 +1052,75 @@ header.scrolled {
   to { opacity: 1; transform: scale(1) translateY(0); }
 }
 
+/* RESUME LIGHTBOX MODAL */
+.resume-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 7, 16, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: certFadeIn 0.25s ease-out;
+}
+
+.resume-modal-content {
+  background: #0d1226;
+  border: 1px solid rgba(0, 242, 254, 0.3);
+  border-radius: 16px;
+  width: 100%;
+  max-width: 960px;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7), 0 0 35px rgba(0, 242, 254, 0.15);
+  overflow: hidden;
+  animation: certScaleIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.resume-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  flex-shrink: 0;
+}
+
+.resume-modal-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.resume-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.resume-modal-body {
+  flex: 1;
+  width: 100%;
+  background: #111528;
+  position: relative;
+}
+
+.resume-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #ffffff;
+}
+
+
 
 /* ACHIEVEMENTS SECTION */
 #achievements {

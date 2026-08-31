@@ -24,6 +24,34 @@ const Hero = ({ onOpenResume }) => {
             I also have an interest in <strong>Data Analytics and AI/ML</strong>, working with technologies such as <strong>Python, Pandas, NumPy, Scikit-learn, Excel, and Tableau</strong>. I enjoy solving problems, building practical projects, and continuously learning new technologies to develop <strong>efficient, scalable, and reliable software solutions</strong>.
           </p>
 
+          {/* Hero CTAs */}
+          <div className="hero-ctas" style={{ marginTop: '28px' }}>
+            <button
+              type="button"
+              onClick={onOpenResume}
+              className="btn btn-primary"
+            >
+              📄 View Resume
+            </button>
+            <a
+              href="/resume.pdf"
+              download="Abhilash_Reddy_Resume.pdf"
+              className="btn btn-secondary"
+            >
+              ⬇ Download Resume
+            </a>
+            <a
+              href="#contact"
+              className="btn btn-secondary"
+              onClick={(e) => {
+                e.preventDefault();
+                document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+              }}
+            >
+              💬 Contact Me
+            </a>
+          </div>
+
           {/* ── Core Strengths Grid ── */}
           <div style={{ marginTop: '36px' }}>
             <div className="about-highlight-title" style={{ marginBottom: '16px', fontSize: '1rem' }}>
@@ -77,8 +105,21 @@ const Hero = ({ onOpenResume }) => {
             <div className="hero-img-ring"></div>
           </div>
           {/* Resume buttons below photo */}
-          <div className="hero-photo-ctas">
-            <a href="/resume.pdf" download="Abhilash_Reddy_Resume.pdf" className="btn btn-primary">
+          <div className="hero-photo-ctas" style={{ gap: '10px' }}>
+            <button
+              type="button"
+              onClick={onOpenResume}
+              className="btn btn-primary"
+              style={{ width: '100%' }}
+            >
+              👁️ View Resume
+            </button>
+            <a
+              href="/resume.pdf"
+              download="Abhilash_Reddy_Resume.pdf"
+              className="btn btn-secondary"
+              style={{ width: '100%' }}
+            >
               ⬇ Download Resume
             </a>
           </div>
